@@ -15,7 +15,7 @@ L'elenco dei campi inizialmente sarà vuoto. Per iniziare, ad esempio con i camp
 
 Il modulo si compone di un campo Titolo e quattro schede.
 
-![Parametro dei campi scheda generale](../../../en/images/fields/adding-custom-fields-parameters/01-fields-parameters-general-tab.png)
+![Parametro dei campi scheda generale](../../../it/images/fields/adding-custom-fields-parameters/01-fields-parameters-general-tab.png)
 
 
 ## Titolo
@@ -71,7 +71,7 @@ appaiono come schede separate nel modulo di inserimento dati dell'Articolo.
 
 ### Scheda Opzioni
 
-![Parametri dei campi, scheda opzioni](../../../en/images/fields/adding-custom-fields-parameters/02-fields-parameters-options-tab.png)
+![Parametri dei campi, scheda opzioni](../../../it/images/fields/adding-custom-fields-parameters/02-fields-parameters-options-tab.png)
 
 #### Opzioni del Modulo
 
@@ -131,13 +131,13 @@ di visualizzazione dell'elemento di contenuto. Questo potrebbe portare alla divu
 
 ### Scheda Pubblicazione
 
-![Parametri dei campi, scheda pubblicazione](../../../en/images/fields/adding-custom-fields-parameters/03-fields-parameters-publishing-tab.png)
+![Parametri dei campi, scheda pubblicazione](../../../it/images/fields/adding-custom-fields-parameters/03-fields-parameters-publishing-tab.png)
 
 ### Scheda Permessi
 
 Le autorizzazioni per ciascun gruppo di utenti sono autoesplicative per le azioni *Elimina*, *Modifica* e *Modifica stato*. Le autorizzazioni indicano chi può fare cosa con l'intero campo, ad esempio eliminarlo, modificarlo o annullarne la pubblicazione.
 
-![Parametri dei campi, scheda permessi](../../../en/images/fields/adding-custom-fields-parameters/04-fields-parameters-permissions-tab.png)
+![Parametri dei campi, scheda permessi](../../../it/images/fields/adding-custom-fields-parameters/04-fields-parameters-permissions-tab.png)
 
 L'autorizzazione *Modifica valore campo personalizzato* può creare confusione. Indica chi può modificare il contenuto del campo. Per impostazione predefinita, è configurata su **Non consentito (Ereditato)** per tutti i gruppi, tranne che per i Super User. Due esempi:
 

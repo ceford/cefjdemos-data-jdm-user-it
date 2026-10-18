@@ -39,7 +39,7 @@ Sono disponibili tre stili:
 
 Il chevron verso il basso a destra dell'icona dell'elenco puntato apre un piccolo pannello che consente di selezionare lo stile preferito per un elemento dell'elenco selezionato:
 
-![Strumenti di manipolazione degli elenchi puntati](../../../en/images/articles/article-lists/01-articles-edit-list-bullets.png)
+![Strumenti di manipolazione degli elenchi puntati](../../../it/images/articles/article-lists/01-articles-edit-list-bullets.png)
 
 L'icona dell'elenco funziona come un interruttore. Se il cursore si trova in un paragrafo e viene selezionata una pallottola, il paragrafo diventa un elemento dell'elenco. Se la pallottola viene selezionata di nuovo, l'elemento dell'elenco torna a essere un paragrafo.
 
@@ -66,7 +66,7 @@ Sono disponibili sei stili:
 - Lettere maiuscole: A, B, C ...
 - Numeri romani maiuscoli: I, II, III ...
 
-![Strumenti di manipolazione degli elenchi numerati](../../../en/images/articles/article-lists/02-articles-edit-list-numbers.png)
+![Strumenti di manipolazione degli elenchi numerati](../../../it/images/articles/article-lists/02-articles-edit-list-numbers.png)
 
 Gli elenchi numerati funzionano in modo leggermente diverso. Quando un elemento dell'elenco è rientrato, assume il primo valore numerico e i numeri nel resto dell'elenco salgono in modo che l'elenco sia sempre in ordine numerico corretto.
 

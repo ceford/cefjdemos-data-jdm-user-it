@@ -66,7 +66,7 @@ predefinita. Un pulsante **Accedi con passkey** sarà presente nelle schermate
 di accesso predefinite di Joomla 4 e versioni successive, come illustrato
 nella schermata di accesso dell'amministratore:
 
-![modulo di accesso sicuro dell'amministratore](../../../en/images/users/passkey-login/02-login-form.png)
+![modulo di accesso sicuro dell'amministratore](../../../it/images/users/passkey-login/02-login-form.png)
 
 ## Configurazione dell'utente
 
@@ -94,7 +94,7 @@ combinazione delle opzioni precedenti, a seconda dell'autenticatore — il
 messaggio scompare, l'autenticatore viene registrato e la schermata appare
 come segue:
 
-![autenticatore registrato per l'accesso sicuro dell'amministratore](../../../en/images/users/passkey-login/04-registered-authenticator.png)
+![autenticatore registrato per l'accesso sicuro dell'amministratore](../../../it/images/users/passkey-login/04-registered-authenticator.png)
 
 È molto importante notare che puoi registrare o rimuovere autenticatori solo
 dal tuo account utente. Per motivi di sicurezza, anche a un Super User è

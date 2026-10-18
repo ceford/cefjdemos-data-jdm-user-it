@@ -15,7 +15,7 @@ Puoi avere quanti menu del Sito e dell'Amministratore desideri, in quasi qualsia
 
 ## Schermata
 
-![Menu dashboard](../../../en/images/dashboards/menu-dashboard/01-menus-dashboard.png)
+![Menu dashboard](../../../it/images/dashboards/menu-dashboard/01-menus-dashboard.png)
 
 *Tradotto da openai.com*
 

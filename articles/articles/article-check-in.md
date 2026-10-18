@@ -39,7 +39,7 @@ Dal menu Amministratore:
   **Sistema → Pannello di Manutenzione → Check-in Globale**.
 - L'elenco mostra il numero di elementi estratti.
 
-![Pagina di check-in globale](../../../en/images/articles/article-check-in/01-global-checkin.png)
+![Pagina di check-in globale](../../../it/images/articles/article-check-in/01-global-checkin.png)
 
 - Dall'elenco delle tabelle del database seleziona la casella di controllo per il tipo di elemento da registrare.
 - Seleziona *Check-in* dalla Toolbar.

@@ -27,11 +27,11 @@ Per visualizzare le posizioni dei moduli è necessario aggiungere ?tp=1 o &tp=1 
 
 ### Posizioni dei Template Amministratore Atum
 
-![posizioni dei template atum](../../../en/images/modules/module-positions/01-template-positions-templates-page.png)
+![posizioni dei template atum](../../../it/images/modules/module-positions/01-template-positions-templates-page.png)
 
 ### Posizioni dei Template Sito Cassiopeia
 
-![posizioni dei template cassiopeia](../../../en/images/modules/module-positions/02-template-positions-site-page.png)
+![posizioni dei template cassiopeia](../../../it/images/modules/module-positions/02-template-positions-site-page.png)
 
 Puoi anche trovare utile questo diagramma delle posizioni dei moduli:
 

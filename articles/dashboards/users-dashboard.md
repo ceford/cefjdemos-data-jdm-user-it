@@ -13,7 +13,7 @@ Il Dashboard Utenti è accessibile tramite l'icona a destra dell'elemento di men
 
 ## Screenshot
 
-![Dashboard utenti](../../../en/images/dashboards/users-dashboard/01-users-dashboard.png)
+![Dashboard utenti](../../../it/images/dashboards/users-dashboard/01-users-dashboard.png)
 
 *Tradotto da openai.com*
 

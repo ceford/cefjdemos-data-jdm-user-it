@@ -19,7 +19,7 @@ I parametri comuni dei campi sono descritti in un articolo separato.
 * **Etichetta** Questo è ciò che viene visualizzato nell'output. Se lasciato vuoto, viene impostato
 dal contenuto del campo Titolo, ma può essere modificato.
 
-![creazione del campo documento](../../../en/images/fields/adding-custom-fields-document-field/01-fields-document-edit.png)
+![creazione del campo documento](../../../it/images/fields/adding-custom-fields-document-field/01-fields-document-edit.png)
 
 **Nota:** In questo esempio, l'inclusione del tipo di campo nel Titolo è esclusivamente a
 scopo dimostrativo. Nei titoli dei propri campi, ometterla.
@@ -31,7 +31,7 @@ selettore multimediale.
 
 Lo screenshot seguente mostra un file audio selezionato:
 
-![immissione dei dati del campo documento](../../../en/images/fields/adding-custom-fields-document-field/02-fields-document-data-entry.png)
+![immissione dei dati del campo documento](../../../it/images/fields/adding-custom-fields-document-field/02-fields-document-data-entry.png)
 
 I campi vengono visualizzati in un articolo solo se compilati nel modulo di immissione dei dati dell'articolo.
 
@@ -41,6 +41,6 @@ Lo screenshot seguente del sito mostra il campo visualizzato in un articolo. L'o
 *Visualizzazione automatica* è responsabile della posizione del campo, mentre
 il template è responsabile della progettazione del campo.
 
-![visualizzazione del campo documento nel sito](../../../en/images/fields/adding-custom-fields-document-field/03-fields-document-site.png)
+![visualizzazione del campo documento nel sito](../../../it/images/fields/adding-custom-fields-document-field/03-fields-document-site.png)
 
 *Tradotto da openai.com*

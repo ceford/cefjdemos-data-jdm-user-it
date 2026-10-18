@@ -77,7 +77,7 @@ Ora la nuova chiave può essere tradotta in ogni lingua. Le traduzioni saranno s
 - Salva & Chiudi il modulo.
 - Ripeti il processo di traduzione per ogni lingua.
 
-![form modifica sostituzioni lingue](../../../en/images/languages/language-overrides/01-language-overrides-edit.png)
+![form modifica sostituzioni lingue](../../../it/images/languages/language-overrides/01-language-overrides-edit.png)
 
 Infine, verifica che la traduzione sia stata implementata.
 

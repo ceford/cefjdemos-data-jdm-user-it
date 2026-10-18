@@ -13,7 +13,7 @@ L'articolo *Aggiungere un articolo* è stato trattato in un articolo della serie
 
 Lo screenshot seguente mostra il modulo di modifica con un articolo che è già stato salvato.
 
-![Il modulo di modifica del contenuto](../../../en/images/articles/article-content/01-articles-edit-content.png)
+![Il modulo di modifica del contenuto](../../../it/images/articles/article-content/01-articles-edit-content.png)
 
 ## Inserimento dati
 

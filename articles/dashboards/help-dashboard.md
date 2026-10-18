@@ -13,7 +13,7 @@ La schermata di Aiuto non è intitolata come una Dashboard, ma ha tutte le funzi
 
 ## Screenshot
 
-![Dashboard di aiuto](../../../en/images/dashboards/help-dashboard/01-help-dashboard.png)
+![Dashboard di aiuto](../../../it/images/dashboards/help-dashboard/01-help-dashboard.png)
 
 *Tradotto da openai.com*
 

@@ -19,7 +19,7 @@ Questi sono i problemi che il componente Media può gestire.
 
 Ad esempio, l'immagine seguente mostra un gruppo di animali che è un po' troppo grande per lo scopo previsto. Potrebbe essere ritagliata oppure ridimensionata.
 
-![Immagine di animali](../../../en/images/media/media-image-crop-resize-rotate/01-media-crop-serengeti.png)
+![Immagine di animali](../../../it/images/media/media-image-crop-resize-rotate/01-media-crop-serengeti.png)
 
 ## Ritaglia
 

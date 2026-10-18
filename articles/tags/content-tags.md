@@ -36,7 +36,7 @@ solo utenti specifici possano aggiungere nuovi tag.
 La schermata seguente mostra i tag utilizzati in un sito contenente articoli sui
 siti patrimonio dell'umanità dell'UNESCO. In questo caso ogni tag ha un colore distintivo. 
 
-![la pagina dell'elenco dei tag](../../../en/images/tags/content-tags/01-tags-example.png)
+![la pagina dell'elenco dei tag](../../../it/images/tags/content-tags/01-tags-example.png)
 
 Quando vengono creati, i tag vengono visualizzati come collegamenti negli elementi a cui sono assegnati. 
 Gli stili e le posizioni dei tag sono definiti dal template del sito. Spesso
@@ -54,7 +54,7 @@ Questa schermata mostra i tag in una struttura utilizzata per un sito multilingu
 Ogni lingua ha un elenco di tag con un tag della lingua come elemento principale. 
 Il tag principale viene utilizzato nei moduli *Tag popolari* e *Tag simili*.
 
-![la pagina dell'elenco dei tag](../../../en/images/tags/content-tags/02-tags-list.png)
+![la pagina dell'elenco dei tag](../../../it/images/tags/content-tags/02-tags-list.png)
 
 Indipendentemente dal modo in cui vengono creati, i tag sono disponibili in questo elenco.
 
@@ -63,7 +63,7 @@ Indipendentemente dal modo in cui vengono creati, i tag sono disponibili in ques
 
 ### La scheda Dettagli tag
 
-![modulo di modifica del tag, scheda delle opzioni con classi CSS bootstrap](../../../en/images/tags/content-tags/03-edit-tag-details-tab.png)
+![modulo di modifica del tag, scheda delle opzioni con classi CSS bootstrap](../../../it/images/tags/content-tags/03-edit-tag-details-tab.png)
 
 - **Titolo** Questo è l'unico campo *obbligatorio*. 
 - **Alias** Viene creato dal titolo al momento del salvataggio.
@@ -83,7 +83,7 @@ Indipendentemente dal modo in cui vengono creati, i tag sono disponibili in ques
 - **Classe CSS per il collegamento del tag** Per impostazione predefinita, i tag vengono visualizzati come pulsanti blu. È possibile inserire qui le dichiarazioni di classe per personalizzare l'aspetto dei tag e assegnare colori diversi a tag diversi. Esempio: `bg-danger-subtle border border-danger` sono classi Bootstrap che producono un pulsante rosa con un bordo rosso.
 - **Immagine teaser e immagine completa** Impostare le immagini per il tag: un'immagine teaser per l'elenco dei tag e/o un'immagine completa per la pagina del tag.
 
-![modulo di modifica del tag, scheda delle opzioni con classi CSS bootstrap](../../../en/images/tags/content-tags/04-edit-tag-options-tab.png)
+![modulo di modifica del tag, scheda delle opzioni con classi CSS bootstrap](../../../it/images/tags/content-tags/04-edit-tag-options-tab.png)
 
 ### La scheda Pubblicazione
 
@@ -133,12 +133,12 @@ Utilizzare l'elenco dei tag per trovare, aprire e modificare le impostazioni dei
 
 Una volta creati, i tag sono disponibili per l'uso nei contenuti e in moduli come **Tag popolari** e **Tag simili**. Gli esempi seguenti mostrano come potrebbero apparire in un sito che utilizza il template predefinito **Cassiopeia**.
 
-![tag visualizzati in un articolo e nei moduli dei tag popolari e dei tag simili](../../../en/images/tags/content-tags/05-tag-modules-site-view.png)
+![tag visualizzati in un articolo e nei moduli dei tag popolari e dei tag simili](../../../it/images/tags/content-tags/05-tag-modules-site-view.png)
 
 Quando si seleziona uno dei tag, si viene indirizzati a una pagina che elenca
 tutti gli elementi assegnati a quel particolare tag:
 
-![esempio dell'utilizzo dei tag nel sito con un labrador nero](../../../en/images/tags/content-tags/06-items-with-cultural-site-tag.png)
+![esempio dell'utilizzo dei tag nel sito con un labrador nero](../../../it/images/tags/content-tags/06-items-with-cultural-site-tag.png)
 
 L'elenco degli elementi è un elenco filtrato dei contenuti del sito web con il tag selezionato.
 Viene fornita una casella di filtro per facilitare la ricerca degli elementi man mano che l'elenco cresce. 

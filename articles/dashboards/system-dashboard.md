@@ -26,7 +26,7 @@ Gli elementi individuali sono trattati in altri tutorial.
 
 ## Schermata
 
-![Cruscotto di sistema](../../../en/images/dashboards/system-dashboard/01-system-dashboard.png)
+![Cruscotto di sistema](../../../it/images/dashboards/system-dashboard/01-system-dashboard.png)
 
 *Tradotto da openai.com*
 

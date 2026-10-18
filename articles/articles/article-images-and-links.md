@@ -19,7 +19,7 @@ Altri articoli hanno descritto come incorporare immagini e collegamenti nel cont
 
 Per questo articolo, a partire da un'immagine di una rana arboricola verde larga 1024 pixel, sono state create due immagini più piccole, rispettivamente di 128 e 256 pixel di larghezza. Nota: è meglio preparare le immagini nel tuo strumento preferito di elaborazione delle immagini, come *Gimp*. Le immagini di piccola e media dimensione sono state utilizzate per creare i seguenti screenshot.
 
-![Modulo di modifica articolo, scheda immagini e collegamenti](../../../en/images/articles/article-images-and-links/01-articles-edit-images-and-links-tab.png)
+![Modulo di modifica articolo, scheda immagini e collegamenti](../../../it/images/articles/article-images-and-links/01-articles-edit-images-and-links-tab.png)
 
 ## Campi del Modulo
 
@@ -56,11 +56,11 @@ Esattamente gli stessi dati di inserimento del Link A.
 
 Lo screenshot qui sotto mostra un layout di blog di categoria con l'*Immagine Introduttiva*. Potrebbe essere stato meglio utilizzare un'immagine panoramica con la stessa altezza ma una larghezza molto maggiore per sfruttare lo spazio bianco vuoto.
 
-![Esempio di immagine di anteprima nella pagina della categoria blog](../../../en/images/articles/article-images-and-links/02-site-intro-image.png)
+![Esempio di immagine di anteprima nella pagina della categoria blog](../../../it/images/articles/article-images-and-links/02-site-intro-image.png)
 
 Lo screenshot qui sotto mostra la pagina di un singolo articolo con l'*Immagine dell'Articolo Completo* e il Link A. L'immagine è stata allineata a destra e la didascalia visibile aggiunge qualcosa a quanto detto nella Descrizione affinché abbia senso per i lettori di schermo.
 
-![Esempio di immagine completa nella pagina del singolo articolo](../../../en/images/articles/article-images-and-links/03-site-full-article-image.png)
+![Esempio di immagine completa nella pagina del singolo articolo](../../../it/images/articles/article-images-and-links/03-site-full-article-image.png)
 
 *Tradotto da openai.com*
 

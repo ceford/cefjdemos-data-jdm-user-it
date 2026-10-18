@@ -13,7 +13,7 @@ Le schermate di modifica degli articoli hanno layout differenti nel backend e ne
 
 ## Schermata
 
-![La scheda di modifica della configurazione](../../../en/images/articles/article-configure-edit-screen/01-articles-edit-configure-edit-screen-tab.png)
+![La scheda di modifica della configurazione](../../../it/images/articles/article-configure-edit-screen/01-articles-edit-configure-edit-screen-tab.png)
 
 ## Configurare il pannello di modifica schermo
 

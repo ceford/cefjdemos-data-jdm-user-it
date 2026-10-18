@@ -32,7 +32,7 @@ La sezione *Generic Field* consente di inserire le coppie *Titolo* e *Valore* ol
 
 Di seguito è riportato un esempio di uno schema Libro in un modulo di modifica Articolo.
 
-![A book schema edit form](../../../en/images/schemas/book/01-edit-schema-book.png)
+![A book schema edit form](../../../it/images/schemas/book/01-edit-schema-book.png)
 
 *Tradotto da openai.com*
 

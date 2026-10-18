@@ -31,7 +31,7 @@ La proprietà *timeRequired* rappresenta il tempo di lettura stimato nel formato
 
 Di seguito è riportato un esempio di campo schema personalizzato in un modulo di modifica articolo.
 
-![A custom schema edit form](../../../en/images/schemas/custom/01-edit-schema-custom.png)
+![A custom schema edit form](../../../it/images/schemas/custom/01-edit-schema-custom.png)
 
 *Tradotto da openai.com*
 

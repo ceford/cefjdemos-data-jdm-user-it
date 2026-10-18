@@ -36,7 +36,7 @@ Dopo aver effettuato l'accesso all'interfaccia Amministratore:
 - Se ricevi il messaggio *La pagina richiesta non può essere trovata*, accedi al Frontend e riprova.
 - Per chiudere la finestra di Anteprima, seleziona il pulsante *X* nell'angolo in alto a destra.
 
-![La finestra di anteprima](../../../en/images/articles/article-preview/01-article-edit-preview.png)
+![La finestra di anteprima](../../../it/images/articles/article-preview/01-article-edit-preview.png)
 
 *Tradotto da openai.com*
 

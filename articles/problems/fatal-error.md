@@ -18,11 +18,11 @@ che ti aspettavi. Ci sono due tipi di pagine di errore:
 
 ### Pagina di Errore del Sistema
 
-![Pagina di errore fatale del sistema](../../../en/images/problems/fatal-error/01-fatal-error.png)
+![Pagina di errore fatale del sistema](../../../it/images/problems/fatal-error/01-fatal-error.png)
 
 ### Pagina di Errore del Modello
 
-![Pagina di errore del modello](../../../en/images/problems/fatal-error/02-template-error.png)
+![Pagina di errore del modello](../../../it/images/problems/fatal-error/02-template-error.png)
 
 ## Come Risolvere
 

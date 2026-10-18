@@ -24,7 +24,7 @@ La maggior parte degli elementi sono link auto-esplicativi che duplicano quelli 
 
 ## Schermata
 
-![Dashboard principale](../../../en/images/dashboards/home-dashboard/01-home-dashboard.png)
+![Dashboard principale](../../../it/images/dashboards/home-dashboard/01-home-dashboard.png)
 
 *Tradotto da openai.com*
 

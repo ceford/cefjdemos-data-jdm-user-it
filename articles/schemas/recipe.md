@@ -37,7 +37,7 @@ La sezione *Generic Field* consente di inserire coppie di *Title* e *Value* oltr
 
 Di seguito è riportato un esempio di schema di ricetta in un modulo di modifica dell'articolo.
 
-![A recipe schema edit form](../../../en/images/schemas/recipe/01-edit-schema-recipe.png)
+![A recipe schema edit form](../../../it/images/schemas/recipe/01-edit-schema-recipe.png)
 
 *Tradotto da openai.com*
 

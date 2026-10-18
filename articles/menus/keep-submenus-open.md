@@ -13,7 +13,7 @@ Un modulo menu può essere utilizzato per visualizzare un menu orizzontale (soli
 
 Tuttavia, in un menu verticale (barra laterale), spesso è desiderabile lasciare aperto un sottomenu quando contiene la voce di menu attiva. In Joomla 6.0 è stata introdotta una nuova classe CSS, `nav-active-open`, specificamente per consentire il controllo dell'apertura automatica dei sottomenu al caricamento della pagina per la voce di menu attiva. L'impostazione di questa classe consente ora di ottenere questo risultato. La classe viene impostata nel modulo tramite il backend.
 
-![impostazione della classe del menu nel backend per nav-active-open per mantenere aperto il menu attivo](../../../en/images/menus/keep-submenus-open/01-menu-class-setting.png)
+![impostazione della classe del menu nel backend per nav-active-open per mantenere aperto il menu attivo](../../../it/images/menus/keep-submenus-open/01-menu-class-setting.png)
 
 ## Come creare un menu della barra laterale senza il toggle a discesa
 
@@ -25,7 +25,7 @@ Questo è il modo in cui viene realizzato questo particolare override del templa
 
 2. Passa alla scheda Crea override e seleziona mod_menu:
 
-![selezione dell'override del template del modulo menu](../../../en/images/menus/keep-submenus-open/02-create-override-select-mod-menu.png)
+![selezione dell'override del template del modulo menu](../../../it/images/menus/keep-submenus-open/02-create-override-select-mod-menu.png)
 
 In questo modo tutti i file di layout del menu verranno copiati dal modulo menu nell'override. Torna quindi alla scheda Editor.
 
@@ -33,7 +33,7 @@ In questo modo tutti i file di layout del menu verranno copiati dal modulo menu 
 
 4. Crea un nuovo file nella cartella html → mod_menu. Il nome non deve contenere un carattere di sottolineatura. In questo esempio il nuovo file si chiama `treedefault.php`. Questo consente di selezionare il layout del menu predefinito oppure questo layout alternativo in uno qualsiasi dei moduli menu. Nell'elenco seguente dei file di override, l'originale è evidenziato in rosso e la nuova alternativa è evidenziata in verde.
 
-![scheda di modifica dell'override mod_menu - apertura di default.php](../../../en/images/menus/keep-submenus-open/03-edit-mod-menu.png)
+![scheda di modifica dell'override mod_menu - apertura di default.php](../../../it/images/menus/keep-submenus-open/03-edit-mod-menu.png)
 
 4. Modifica il nuovo file di layout. I passaggi seguenti sono elencati in ordine inverso per
 preservare i numeri di riga durante il processo di modifica:
@@ -187,6 +187,6 @@ $startLevel = (int) $params->get('startLevel', 1);
 
 Il risultato è un elenco semplice, senza funzionalità di toggle per il modulo menu della barra laterale, illustrato qui a sinistra:
 
-![risultato con override del template - elenco semplice senza pulsanti e funzionalità di toggle](../../../en/images/menus/keep-submenus-open/05-site-result.png)
+![risultato con override del template - elenco semplice senza pulsanti e funzionalità di toggle](../../../it/images/menus/keep-submenus-open/05-site-result.png)
 
 *Tradotto da openai.com*

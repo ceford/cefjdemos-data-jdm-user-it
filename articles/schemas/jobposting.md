@@ -36,7 +36,7 @@ La sezione *Generic Field* consente di inserire coppie di *Titolo* e *Valore* ol
 
 Di seguito è riportato un esempio di uno schema JobPosting in un modulo di modifica Articolo.
 
-![A jobposting schema edit form](../../../en/images/schemas/jobposting/01-edit-schema-jobposting.png)
+![A jobposting schema edit form](../../../it/images/schemas/jobposting/01-edit-schema-jobposting.png)
 
 *Tradotto da openai.com*
 

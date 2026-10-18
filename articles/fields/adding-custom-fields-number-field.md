@@ -15,7 +15,7 @@ Il campo numerico consente di immettere un numero reale con la possibilità di a
 
 ### Scheda generale
 
-![Creazione del campo numerico](../../../en/images/fields/adding-custom-fields-number-field/01-fields-number-edit.png)
+![Creazione del campo numerico](../../../it/images/fields/adding-custom-fields-number-field/01-fields-number-edit.png)
 
 - **Tipo** Numero, che non può essere modificato dopo la selezione.
 - **Nome** Il nome univoco del campo.
@@ -70,7 +70,7 @@ Il contenuto di queste schede è autoesplicativo e trattato altrove.
 
 Inserimento dei dati: è sufficiente digitare il valore desiderato. Questo esempio mostra il punto di ebollizione dell'Argon:
 
-![Inserimento di dati in un campo numerico](../../../en/images/fields/adding-custom-fields-number-field/02-fields-number-data-entry.png)
+![Inserimento di dati in un campo numerico](../../../it/images/fields/adding-custom-fields-number-field/02-fields-number-data-entry.png)
 
 **Attenzione:** se il numero inserito non rientra nell'intervallo minimo e massimo impostato nelle opzioni di creazione del campo, un'etichetta al passaggio del mouse del browser lo segnalerà, ma le informazioni fornite non vengono applicate. È possibile inserire un numero al di fuori dell'intervallo e questo verrà accettato.
 
@@ -78,6 +78,6 @@ Inserimento dei dati: è sufficiente digitare il valore desiderato. Questo esemp
 
 L'immagine seguente mostra la visualizzazione di un elemento con un valore negativo:
 
-![Visualizzazione di un campo numerico nel sito](../../../en/images/fields/adding-custom-fields-number-field/03-fields-number-site.png)
+![Visualizzazione di un campo numerico nel sito](../../../it/images/fields/adding-custom-fields-number-field/03-fields-number-site.png)
 
 *Tradotto da openai.com*

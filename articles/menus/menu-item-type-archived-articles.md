@@ -22,7 +22,7 @@ Ma cosa succede se gli articoli più vecchi devono essere resi disponibili ai vi
 5. Cambia qualsiasi altro parametro per soddisfare le tue esigenze. Ad esempio, potresti eliminare **Tutte le Categorie** e scegliere una o più categorie dall'elenco a discesa.
 6. Seleziona **Salva & Chiudi** per creare il nuovo elemento del menu.
 
-![Modulo Menu Articoli Archiviati](../../../en/images/menus/menu-item-type-archived-articles/01-menus-articles-archived.png)
+![Modulo Menu Articoli Archiviati](../../../it/images/menus/menu-item-type-archived-articles/01-menus-articles-archived.png)
 
 Ci sono un numero di parametri che puoi cambiare – puoi trovare informazioni più dettagliate nella schermata di [Aiuto](jdocmanual?article=help/menu-items/menu-item-article-archived).
 
@@ -32,7 +32,7 @@ Dopo aver salvato, il nuovo elemento del menu apparirà nel menu del Sito nell'o
 
 Il link *Articoli Archiviati* conduce a una pagina che visualizza un elenco di articoli archiviati:
 
-![Modulo del Menu Articoli Archiviati](../../../en/images/menus/menu-item-type-archived-articles/02-menus-articles-archived-display.png)
+![Modulo del Menu Articoli Archiviati](../../../it/images/menus/menu-item-type-archived-articles/02-menus-articles-archived-display.png)
 
 Questo esempio è l'output predefinito. Puoi scegliere di modificarlo in modo che, ad esempio, mostri solo il titolo collegato e la categoria – Joomla ti consente di modificarlo facilmente. Potresti decidere di mostrare solo il titolo, ma vale la pena sperimentare per configurarlo come desideri.
 

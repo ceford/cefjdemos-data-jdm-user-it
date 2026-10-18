@@ -29,7 +29,7 @@ La sezione *Campo Generico* consente di inserire coppie di *Titolo* e *Valore* o
 
 Di seguito è riportato un esempio di schema Persona in un modulo di modifica Articolo.
 
-![A person schema edit form](../../../en/images/schemas/person/01-edit-schema-person.png)
+![A person schema edit form](../../../it/images/schemas/person/01-edit-schema-person.png)
 
 *Tradotto da openai.com*
 

@@ -13,7 +13,7 @@ Per aprire il Dashboard dei Componenti, seleziona l'icona del dashboard alla des
 
 ## Schermata
 
-![Dashboard dei componenti](../../../en/images/dashboards/components-dashboard/01-components-dashboard.png)
+![Dashboard dei componenti](../../../it/images/dashboards/components-dashboard/01-components-dashboard.png)
 
 *Tradotto da openai.com*
 

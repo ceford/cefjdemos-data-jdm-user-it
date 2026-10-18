@@ -20,7 +20,7 @@ pannello vuoto **Aggiungi modulo alla dashboard**.
 
 ## Screenshot
 
-![Dashboard dei contenuti](../../../en/images/dashboards/content-dashboard/01-content-dashboard.png)
+![Dashboard dei contenuti](../../../it/images/dashboards/content-dashboard/01-content-dashboard.png)
 
 *Tradotto da openai.com*
 

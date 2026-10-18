@@ -28,7 +28,7 @@ La sezione *Generic Field* consente di inserire coppie di *Title* e *Value* oltr
 
 Di seguito è riportato un esempio di schema di Evento in un modulo di modifica Articolo.
 
-![An event schema edit form](../../../en/images/schemas/event/01-edit-schema-event.png)
+![An event schema edit form](../../../it/images/schemas/event/01-edit-schema-event.png)
 
 *Tradotto da openai.com*
 

@@ -27,7 +27,7 @@ deve essere abilitato!
 
 ## Screenshot
 
-![Controllo accessibilità](../../../en/images/articles/article-accessibility-check/01-articles-accessibility-check.png)
+![Controllo accessibilità](../../../it/images/articles/article-accessibility-check/01-articles-accessibility-check.png)
 
 Lo strumento di controllo è azionato con l'icona del cerchio blu in basso a destra dello schermo. Selezionalo per aprire o chiudere un report. Seleziona il segno di spunta verde (o la croce gialla) per visualizzare ciascun elemento che è stato testato.
 

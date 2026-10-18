@@ -15,7 +15,7 @@ Il tipo di campo modulo nota consente di creare titoli, testi, descrizioni e per
 
 ### Scheda Generale
 
-![Creazione del campo nota](../../../en/images/fields/adding-custom-fields-note-field/01-fields-note-edit.png)
+![Creazione del campo nota](../../../it/images/fields/adding-custom-fields-note-field/01-fields-note-edit.png)
 
 - **Tipo** Numero, che non può essere modificato dopo la selezione.
 - **Nome** Il nome univoco del campo.
@@ -42,7 +42,7 @@ Il tipo di campo modulo nota consente di creare titoli, testi, descrizioni e per
 
 Nel modulo di inserimento dati, il campo nota appare tra gli altri campi come testo formattato in base alle scelte di stile impostate nel campo. Potrebbe contenere istruzioni o informazioni.
 
-![Inserimento dati del campo numero](../../../en/images/fields/adding-custom-fields-note-field/02-fields-note-data-entry.png)
+![Inserimento dati del campo numero](../../../it/images/fields/adding-custom-fields-note-field/02-fields-note-data-entry.png)
 
 **Suggerimento:** Utilizza il meccanismo di ordinamento dei campi per ordinare la posizione della nota tra gli altri campi. Puoi avere diversi campi Nota per fornire struttura e informazioni ai tuoi campi.
 
@@ -50,6 +50,6 @@ Nel modulo di inserimento dati, il campo nota appare tra gli altri campi come te
 
 Se *Visualizza nel frontend* è impostato su *Sì*, il campo Nota appare tra gli altri campi nel frontend. Potrebbe contenere informazioni generali comuni a un gruppo di articoli.
 
-![Note field site display](../../../en/images/fields/adding-custom-fields-note-field/03-fields-note-site.png)
+![Note field site display](../../../it/images/fields/adding-custom-fields-note-field/03-fields-note-site.png)
 
 *Tradotto da openai.com*
