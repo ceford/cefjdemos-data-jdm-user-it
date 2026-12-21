@@ -97,4 +97,3 @@ Una volta creato l'override, puoi modificare il layout e gli stili delle tue ema
 | Utenti: Nuovo Utente | Utente - Joomla! | Inviato a un nuovo utente quando viene creato nel backend. |
 
 *Tradotto da openai.com*
-
