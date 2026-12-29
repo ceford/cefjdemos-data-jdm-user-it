@@ -14,36 +14,42 @@ Questa pagina fornisce alcune indicazioni per chi è completamente nuovo alla te
 ## Software di supporto
 
 Joomla! è un'applicazione che dipende da tre elementi di software di supporto:
-il linguaggio di scripting PHP, un database (uno tra MySQL, MariaDB o PostgreSQL)
-e un server web (uno tra Apache, Nginx, Microsoft IIS, o ...). I numeri di versione
-minimi sono indicati nelle tabelle seguenti:
+il linguaggio di scripting PHP, un database (uno tra MySQL, MariaDB o
+PostgreSQL) e un server web (uno tra Apache, Nginx, Microsoft IIS, o ...). Le
+seguenti tabelle mostrano i numeri di versione:
+
+- **Consigliato**: la versione da utilizzare, o una successiva.
+- **Supportato**: la versione più bassa per cui Joomla! risolve i bug.
+- **Minimo**: la versione più bassa che funziona. Se utilizzi una versione
+  inferiore a **Supportato**, dovrai risolvere eventuali problemi da solo.
+
+### Requisiti per Joomla! 6.x
+
+| Software       | Consigliato | Supportato | Minimo          |
+|----------------|-------------|------------|-----------------|
+| PHP            | 8.4         | 8.3.0      | 8.3.0           |
+| **Database**   |             |            |                 |
+| MySQL          | 8.4         | 8.0.13     | 8.0.13          |
+| MariaDB        | 12.0        | 10.6       | 10.4            |
+| PostgreSQL     | 17.6        | 14.0       | 12.0            |
+| **Server Web** |             |            |                 |
+| Apache         | 2.4         | 2.4        | Non specificato |
+| Nginx          | 1.29        | 1.26       | Non specificato |
+| Microsoft IIS  | 10          | 10         | Non specificato |
 
 ### Requisiti per Joomla! 5.x
 
-| Software           | Consigliato     | Minimo      |
-|--------------------|-----------------|-------------|
-| PHP                | 8.3             | 8.1.0       |
-| **Database**       |                 |             |
-| MySQL              | 8.1             | 8.0.13      |
-| MariaDB            | 11.1.0          | 10.4.0      |
-| PostgreSQL         | 16.0            | 12.0        |
-| **Server Web**     |                 |             |
-| Apache             | 2.4             | 2.4         |
-| Nginx              | 1.25            | 1.21        |
-| Microsoft IIS      | 10              | 10          |
-
-### Requisiti per Joomla! 4.x
-
-| Software           | Consigliato     | Minimo      |
-|--------------------|-----------------|-------------|
-| PHP                | 8.2             | 7.2.5       |
-| **Database**       |                 |             |
-| MySQL              | 8.0             | 5.6         |
-| PostgreSQL         | 11.0            | 11.0        |
-| **Server Web**     |                 |             |
-| Apache             | 2.4             | 2.4         |
-| Nginx              | 1.18            | 1.10        |
-| Microsoft IIS      | 10              | 8           |
+| Software       | Consigliato | Supportato | Minimo |
+|----------------|-------------|------------|--------|
+| PHP            | 8.3         | 8.1.0      | 8.1.0  |
+| **Database**   |             |            |        |
+| MySQL          | 8.1         | 8.0.13     | 8.0.13 |
+| MariaDB        | 11.1.0      | 10.4.0     | 10.4.0 |
+| PostgreSQL     | 16.0        | 12.0       | 12.0   |
+| **Server Web** |             |            |        |
+| Apache         | 2.4         | 2.4        | 2.4    |
+| Nginx          | 1.25        | 1.21       | 1.21   |
+| Microsoft IIS  | 10          | 10         | 10     |
 
 ## Servizi di Hosting
 
